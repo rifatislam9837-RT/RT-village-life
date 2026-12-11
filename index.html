@@ -397,5 +397,11 @@ let p=player.g.position;if(hasPet&&!petGroup){petGroup=new THREE.Group();const c
  let p2=player.g.position;const camDist=8,camHeight=5.2+camPitch*7;camera.position.lerp(new THREE.Vector3(p.x+Math.sin(camYaw)*camDist,camHeight,p.z+Math.cos(camYaw)*camDist),.12);camera.lookAt(p.x,1.25+camPitch*5,p.z);renderer.render(scene,camera)}
 requestAnimationFrame(animate);
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+</script><script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
 </script>
 </body></html>
