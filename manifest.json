@@ -3,14 +3,7 @@
   "short_name": "RT Simulator",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "background_color": "#111111",
-  "theme_color": "#111111",
-  "icons": [
-    {
-      "src": "./file_00000000fb9882118138311db4ed0737.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
-}
+  "theme_color": "#111111"
+}l
